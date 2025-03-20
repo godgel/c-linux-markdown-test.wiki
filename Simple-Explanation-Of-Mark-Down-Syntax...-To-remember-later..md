@@ -13,8 +13,9 @@ So, you can express \<h1\> which means This sentence express H1 Tag Sentences...
 > And If you add right-angled symbol, then it shows "Quote sentence..." And small rectangle symbol Etc...
 
 ### And If you Click \<\> Tab, then 2 Back-Tic Symbol inserted between Paragraph, which means You can now insert Programming Code Here... 
-`
+
 For example, 
+`
 ### --------------------------------------
  \#include \<stdio.h\>
 
@@ -36,5 +37,24 @@ For example,
 `
 
 `Test Coding...`
+
+`### --------------------------------------
+ \#include \<stdio.h\>
+
+ int main(void)
+{
+
+ printf(" \n Hello, This is Linux-C-Programming-Test-Code..!!! \n ");
+
+ int numA = 3;
+ int numB =4;
+
+ int sumNum = numA + numB;
+
+ printf("numA + numB = %d ", sumNum);
+
+ return 0;
+}
+### --------------------------------------`
 
 
