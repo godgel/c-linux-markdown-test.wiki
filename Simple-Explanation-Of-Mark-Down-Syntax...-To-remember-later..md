@@ -38,23 +38,23 @@ For example,
 
 `Test Coding...`
 
-`### --------------------------------------
- \#include \<stdio.h\>
+``### --------------------------------------`
+ `\#include \<stdio.h\>`
 
- int main(void)
-{
+ `int main(void)`
+`{`
 
- printf(" \n Hello, This is Linux-C-Programming-Test-Code..!!! \n ");
+ `printf(" \n Hello, This is Linux-C-Programming-Test-Code..!!! \n ");`
 
- int numA = 3;
- int numB =4;
+ `int numA = 3;`
+ `int numB =4;`
 
- int sumNum = numA + numB;
+ `int sumNum = numA + numB;`
 
- printf("numA + numB = %d ", sumNum);
+ `printf("numA + numB = %d ", sumNum);`
 
- return 0;
-}
-### --------------------------------------`
+ `return 0;`
+`}`
+`### --------------------------------------``
 
 
