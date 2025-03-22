@@ -10,6 +10,10 @@ then It shows \< h2 \> tag title size letter and so on....
 ##### Adding Sharp Symbol Five, means showing Heading5 Letter Size,
 ###### Adding Sharp Symbol Six, means showing Heading6 Letter Size.
 
+## ---------------------------------------- 
+   If You do not add any symbol,and you just type some text, then it just show general text.
+## ----------------------------------------
+
 And to express right-angled symbol in the preview panel, like \<h1\> Tag,
 
 You should use Escape Letter, so-called Back-Slash to express this right-angled symbol is just letter which has not have special function included in it, only this time.
