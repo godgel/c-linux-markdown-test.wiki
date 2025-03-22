@@ -17,7 +17,7 @@ then It shows \< h2 \> tag title size letter and so on....
 - 1. Make a link tab button to Clickable between bracket \[ \], And Type button letter in there,
 - 2. And Type URL link address between Parenthesis \( \) without no spaces between them, 
 - 3. for example : https://www.google.com/
-- 4. [Clink-This-Button-To-Link-Test](https://www.google.com/)
+- 4. [Click-This-Button-To-Link-Test](https://www.google.com/)
 
 ___
 And You can link an image like this,
