@@ -104,10 +104,11 @@ ___
 
 > And If you add right-angled symbol, then it shows "Quote sentence..." with small rectangle symbol at First Letter's left-side, Etc...
 
-### And If you Click \<\> Tab, then 2 Back-Tic Symbol inserted between Paragraph, which means You can now insert Programming Code Here... 
+### And If you Click \<\> Tab, then 2 Back-Tic Symbol inserted between Paragraph, 
+### which means You can now insert Programming Code Here...Like a Code Block Style. 
 
 For example, 
-`
+``
 ### --------------------------------------
  \#include \<stdio.h\>
 
@@ -126,11 +127,12 @@ For example,
  return 0;
 }
 ### --------------------------------------
-`
+``
 
-`Test Coding...`
+Test Coding...
 
-`### --------------------------------------``
+### --------------------------------------
+
  ``\#include \<stdio.h\>``
 
  ``int main(void)``
@@ -147,6 +149,33 @@ For example,
 
  ``return 0;``
 ``}``
-``### --------------------------------------`
+### --------------------------------------
+
+And If You Type One-Back-Tic-Programming-Code-Here-And-One-Back-Tic, then it shows Like a InLine-Style Code...
+
+### ------------ For Example : -----------------
+
+`#include <stdio.h>`
+
+`int main(void)`
+`{`
+   `int got_lotto_number = 777;`
+
+   `printf("This Line Prints Code Like A InLine Style. \n You got a Lotto_Number %d, Congrats...!!!  \n ", got_lotto_number);`
+
+   `return 0;`
+`}`
+
+
+
+
+
+
+
+
+
+
+
+
 
 
