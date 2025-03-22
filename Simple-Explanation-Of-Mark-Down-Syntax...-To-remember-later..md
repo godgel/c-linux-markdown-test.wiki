@@ -19,6 +19,11 @@ then It shows \< h2 \> tag title size letter and so on....
 - 3. for example : https://www.google.com/
 - 4. [Clink-This-Button-To-Link-Test](https://www.google.com/)
 
+___
+And You can link an image like this,
+- 1. Type exclamation mark( \! ), and \[Type-Image-Description\]\(Type-Image-URL-Link_Address\) For Example : 
+- 2. ![An-Image-Link-Test-Button-Clink](https://www.google.com/images/branding/googlelogo/2x/googlelogo_light_color_272x92dp.png)
+
 
 
 ## ---------------------------------------- 
