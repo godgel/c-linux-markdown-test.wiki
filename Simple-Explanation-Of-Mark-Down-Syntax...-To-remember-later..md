@@ -70,7 +70,7 @@ ___
   For Example : 
 
 <!-- Table -->
-|Header-Title|Header-Description1|Header-Description2|
+|Header-Title|Header-Description1|
 |--|--|
 |--|--|
 |2-Dollars|Not-to-much-to-Buy-Something|
