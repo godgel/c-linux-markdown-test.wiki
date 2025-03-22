@@ -18,6 +18,9 @@ then It shows \< h2 \> tag title size letter and so on....
    
 ## ----------------------------------------
 
+##  If you wrap ** sometext with double star symbol( == asterisk ) ** then it makes bold text,
+    And if you wrap that letters with one star symbol between them, it turns * italic letter. * 
+
 And to express right-angled symbol in the preview panel, like \<h1\> Tag,
 
 You should use Escape Letter, so-called Back-Slash to express this right-angled symbol is just letter which has not have special function included in it, only this time.
