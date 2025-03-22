@@ -1,4 +1,4 @@
-[Go-to-right-angled-letter](#right-angled)
+[Go-to-example-letter](#example)
 
 
 # If You add one Sharp symbol in the Wiki Write Tap, It shows \< h1 \> tag, like title h1 size letter in the Preview Tab. In the Browser too. 
@@ -64,7 +64,7 @@ ___
 
 ### And If you Click \<\> Tab, then 2 Back-Tic Symbol inserted between Paragraph, which means You can now insert Programming Code Here... 
 
-For example, 
+For #example, 
 `
 ### --------------------------------------
  \#include \<stdio.h\>
