@@ -1,4 +1,4 @@
-[Go-to-that-text](#right-angled)
+[Go-to-that-text](#\#\#right-angled)
 
 
 # If You add one Sharp symbol in the Wiki Write Tap, It shows \< h1 \> tag, like title h1 size letter in the Preview Tab. In the Browser too. 
@@ -60,7 +60,7 @@ ___
 
 
 
-> And If you add right-angled symbol, then it shows "Quote sentence..." with small rectangle symbol at First Letter's left-side, Etc...
+> And If you add ##right-angled symbol, then it shows "Quote sentence..." with small rectangle symbol at First Letter's left-side, Etc...
 
 ### And If you Click \<\> Tab, then 2 Back-Tic Symbol inserted between Paragraph, which means You can now insert Programming Code Here... 
 
