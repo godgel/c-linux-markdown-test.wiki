@@ -3,7 +3,7 @@
 
 # If You add one Sharp symbol in the Wiki Write Tap, It shows \< h1 \> tag, like title h1 size letter in the Preview Tab. In the Browser too. 
 
-## Likewise, If You add two of Sharp symbol, 
+## Likewise, If You add two of Sharp(==pound) symbol, 
 then It shows \< h2 \> tag title size letter and so on....
 
 # Adding Sharp Symbol One, means showing Heading1 Letter Size,
