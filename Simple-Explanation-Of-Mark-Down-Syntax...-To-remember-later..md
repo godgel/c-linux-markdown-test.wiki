@@ -62,7 +62,19 @@ ___
 -  4. And If You add one star symbol ( \* ) or dash symbol ( \- ) and number 1, 2, 3, 4 and so on ... , 
       then it shows List size ordered letter And Circle Symbol...4 .....
 
+___
+### --------------------------------------
+  How to make a Table...?
+  1. Type Pipe Symbol \( \| Table-Header-Title \| Table-Header-Title-Description\| ) To express Table-Header-Title. 
+  1. And Type Pipe Symbol \( \|\-\-\|) Hyphen-Hyphen- And Pipe Symbol To express Table-First-Row-And-How-Many-Columns, according to Hyphen.
+  For Example : 
+|This-is-Table-Header-Title|This-is-Table-Header-Description-One|This-is-Table-Header-Description-Two|
+|--|--|--|
+|Money|2-Dollars|Not-to-much-to-Buy-Something|
+|Money|200-Dollars|That's Enough to Buy Food|
+|Money|So-Much-Important|To Survive|
 
+### --------------------------------------
 
 
 > And If you add right-angled symbol, then it shows "Quote sentence..." with small rectangle symbol at First Letter's left-side, Etc...
