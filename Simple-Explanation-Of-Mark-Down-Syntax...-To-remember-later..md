@@ -30,17 +30,22 @@ You should use Escape Letter, so-called Back-Slash to express this right-angled 
 So, you can express \<h1\> which means This sentence express H1 Tag Sentences... like this.....
 
 
-*  And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...1
-*  And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...2
-*  And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...3
-*  And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...4 ....
+*  And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size letter And Circle Symbol...1
+*  And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size letter And Circle Symbol...2
+*  And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size letter And Circle Symbol...3
+*  And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size letter And Circle Symbol...4 ....
 
 ___
 
--  1. And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...1
--  2. And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...2
--  3. And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...3
--  4. And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...4 ....
+-  1. And If You add one star symbol ( \* ) or dash symbol ( \- ) and number 1, 2, 3, 4 and so on ... , 
+      then it shows List size ordered letter And Circle Symbol...1
+-  2. And If You add one star symbol ( \* ) or dash symbol ( \- ) and number 1, 2, 3, 4 and so on ... , 
+      then it shows List size ordered letter And Circle Symbol...2
+-  3. And If You add one star symbol ( \* ) or dash symbol ( \- ) and number 1, 2, 3, 4 and so on ... , 
+      then it shows List size ordered letter And Circle Symbol...3
+-  4. And If You add one star symbol ( \* ) or dash symbol ( \- ) and number 1, 2, 3, 4 and so on ... , 
+      then it shows List size ordered letter And Circle Symbol...4 .....
+
 
 
 
