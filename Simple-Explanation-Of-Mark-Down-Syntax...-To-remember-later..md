@@ -68,11 +68,14 @@ ___
   1. Type Pipe Symbol \( \| Table-Header-Title \| Table-Header-Title-Description\| ) To express Table-Header-Title. 
   1. And Type Pipe Symbol \( \|\-\-\|) Hyphen-Hyphen- And Pipe Symbol To express Table-First-Row-And-How-Many-Columns, according to Hyphen.
   For Example : 
-|This-is-Table-Header-Title|This-is-Table-Header-Description-One|This-is-Table-Header-Description-Two|
-|--|--|--|
-|Money|2-Dollars|Not-to-much-to-Buy-Something|
-|Money|200-Dollars|That's Enough to Buy Food|
-|Money|So-Much-Important|To Survive|
+
+<!-- Table -->
+|Header-Title|Header-Description1|Header-Description2|
+|--|--|
+|--|--|
+|2-Dollars|Not-to-much-to-Buy-Something|
+|200-Dollars|That's Enough to Buy Food|
+|So-Much-Important|To Survive|
 
 ### --------------------------------------
 
