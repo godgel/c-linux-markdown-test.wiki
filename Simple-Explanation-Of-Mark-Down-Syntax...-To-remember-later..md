@@ -14,6 +14,7 @@ then It shows \< h2 \> tag title size letter and so on....
    If You do not add any symbol,and you just type some text, then it just show general text.
    It adds horizontal line after you add Heading1, 
    but if you want to add horizontal line again, then you should add 3 underscore symbol.
+   And if you add ~~2-TilDa-Sign~~  ,  then you'll see a strike-through symbol in the center of you letters.  
    ___
    
 ## ----------------------------------------
@@ -21,7 +22,7 @@ then It shows \< h2 \> tag title size letter and so on....
 ##  If you wrap **sometext with double star symbol( == asterisk )** then it makes _bold-text_ ,  _underscore-or-star-symbol-one-italic_
     And if you wrap that letters with one star symbol or underscore between them
     without any space first and last letter, it turns *italic-letter*, _italic-Letter_ 
-    And if you add ~~2-TilDa-Sign~~  ,  then you'll see a strike-through symbol in the center of you letters.  
+   
 
 And to express right-angled symbol in the preview panel, like \<h1\> Tag,
 
