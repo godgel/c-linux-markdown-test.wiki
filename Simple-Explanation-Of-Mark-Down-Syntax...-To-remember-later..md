@@ -12,8 +12,9 @@ then It shows \< h2 \> tag title size letter and so on....
 
 ## And How to make anchor tag link like HTML language does,
 - 1. Make a link tab button to Clickable between bracket \[ \], And Type button letter in there,
-- 2. And Type URL link address between Parenthesis \( \) , for example, https://www.google.com/
-- 3. [Clink This Button To Link Test] (https://www.google.com/)
+- 2. And Type URL link address between Parenthesis \( \) without no spaces between them, 
+- 3. for example : 
+- 4. [Clink-This-Button-To-Link-Test](https://www.google.com/)
 
 
 
