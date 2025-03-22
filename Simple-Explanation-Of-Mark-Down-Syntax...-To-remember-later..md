@@ -72,10 +72,12 @@ ___
 
 <!--  |--|--| <== Left sign just conclude Rows And If you type contents, then will be made column automatically.   -->
 #### \|--\|--\| Signal just conclude Rows And If you type contents, then will be made column automatically.
+##### And If you add colon ( \|--:\| ) to the-right-side-of-the-double-hyphen, then it will be Sorted contents to right-side.
+##### And add left-side it, then will be sorted them left-side.
 
 <!-- Table -->
 |Header-Title|Header-Description1|
-|--|--|  
+|--:|--:|  
 |2-Dollars|Not-to-much-to-Buy-Something|
 |200-Dollars|That's Enough to Buy Food|
 |So-Much-Important|To Survive|
