@@ -8,7 +8,7 @@ then It shows \< h2 \> tag title size letter and so on....
 ### Adding Sharp Symbol Three, means showing Heading3 Letter Size,
 #### Adding Sharp Symbol Four, means showing Heading4 Letter Size,
 ##### Adding Sharp Symbol Five, means showing Heading5 Letter Size,
-####### Adding Sharp Symbol Six, means showing Heading6 Letter Size.
+###### Adding Sharp Symbol Six, means showing Heading6 Letter Size.
 
 And to express right-angled symbol in the preview panel, like \<h1\> Tag,
 
