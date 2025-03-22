@@ -30,7 +30,7 @@ And You can link an image like this,
    If You do not add any symbol,and you just type some text, then it just show general text.
    It adds horizontal line after you add Heading1, 
    but if you want to add horizontal line again, then you should add 3 underscore symbol.
-   And if you add 2-TilDa-Sign  ,  then you'll see a ~~strike-through~~ symbol in the center of you letters.  
+   And if you add \~\~2-TilDa-Sign\~\~  ,  then you'll see a ~~strike-through~~ symbol in the center of you letters.  
    ___
    
 ## ----------------------------------------
