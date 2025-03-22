@@ -10,6 +10,13 @@ then It shows \< h2 \> tag title size letter and so on....
 ##### Adding Sharp Symbol Five, means showing Heading5 Letter Size,
 ###### Adding Sharp Symbol Six, means showing Heading6 Letter Size.
 
+## And How to make anchor tag link like HTML language does,
+- 1. Make a link tab button to Clickable between bracket \[ \], And Type button letter in there,
+- 2. And Type URL link address between Parenthesis \( \) , for example, https://www.google.com/
+- 3. [Clink This Button To Link Test] (https://www.google.com/)
+
+
+
 ## ---------------------------------------- 
    If You do not add any symbol,and you just type some text, then it just show general text.
    It adds horizontal line after you add Heading1, 
