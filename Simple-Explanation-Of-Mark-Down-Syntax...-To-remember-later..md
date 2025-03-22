@@ -19,7 +19,8 @@ then It shows \< h2 \> tag title size letter and so on....
 ## ----------------------------------------
 
 ##  If you wrap **sometext with double star symbol( == asterisk )** then it makes bold text,
-    And if you wrap that letters with one star symbol between them without any space first and last letter, it turns *italic letter.* 
+    And if you wrap that letters with one star symbol or underscore between them
+    without any space first and last letter, it turns *italic letter*, _italicLetter_ 
 
 And to express right-angled symbol in the preview panel, like \<h1\> Tag,
 
