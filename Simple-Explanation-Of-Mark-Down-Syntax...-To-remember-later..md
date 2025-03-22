@@ -29,10 +29,20 @@ And to express right-angled symbol in the preview panel, like \<h1\> Tag,
 You should use Escape Letter, so-called Back-Slash to express this right-angled symbol is just letter which has not have special function included in it, only this time.
 So, you can express \<h1\> which means This sentence express H1 Tag Sentences... like this.....
 
-* \* And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...1
-* \* And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...2
-* \* And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...3
-* \* And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...4 ....
+
+*  And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...1
+*  And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...2
+*  And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...3
+*  And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...4 ....
+
+___
+
+-  1. And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...1
+-  2. And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...2
+-  3. And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...3
+-  4. And If You add one star symbol ( \* ) or dash symbol ( \- ) , then it shows List size ordered letter And Circle Symbol...4 ....
+
+
 
 > And If you add right-angled symbol, then it shows "Quote sentence..." with small rectangle symbol at First Letter's left-side, Etc...
 
