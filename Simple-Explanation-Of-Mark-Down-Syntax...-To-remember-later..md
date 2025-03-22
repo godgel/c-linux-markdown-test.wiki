@@ -132,7 +132,7 @@ For example,
 Test Coding...
 
 ### --------------------------------------
-#### And If you type Specipic Programming Language Name between 
+#### And If you type Specific Programming Language Name between 
 #### double-Back-Tic-symbol, then it displays according to that language style....
 
 ``C``
