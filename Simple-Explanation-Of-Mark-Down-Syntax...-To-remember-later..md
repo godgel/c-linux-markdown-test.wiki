@@ -60,11 +60,11 @@ ___
 
 
 
-> And If you add #right-angled symbol, then it shows "Quote sentence..." with small rectangle symbol at First Letter's left-side, Etc...
+> And If you add right-angled symbol, then it shows "Quote sentence..." with small rectangle symbol at First Letter's left-side, Etc...
 
 ### And If you Click \<\> Tab, then 2 Back-Tic Symbol inserted between Paragraph, which means You can now insert Programming Code Here... 
 
-For #example, 
+For example, 
 `
 ### --------------------------------------
  \#include \<stdio.h\>
