@@ -69,10 +69,13 @@ ___
   1. And Type Pipe Symbol \( \|\-\-\| ) Hyphen-Hyphen- And Pipe Symbol To express Table-First-Row-And-Columns.
   For Example : 
 
+
+<!--  |--|--| <== Left sign just conclude Rows And If you type contents, then will be made column automatically.   -->
+#### \|--\|--\| Signal just conclude Rows And If you type contents, then will be made column automatically.
+
 <!-- Table -->
 |Header-Title|Header-Description1|
-|--|--|  <!--  <== Left Signal just conclude Rows And If you type contents, then will be made column automatically.   -->
-#### <== Left Signal just conclude Rows And If you type contents, then will be made column automatically.
+|--|--|  
 |2-Dollars|Not-to-much-to-Buy-Something|
 |200-Dollars|That's Enough to Buy Food|
 |So-Much-Important|To Survive|
