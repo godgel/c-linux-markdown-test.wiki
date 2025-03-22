@@ -21,6 +21,7 @@ then It shows \< h2 \> tag title size letter and so on....
 ##  If you wrap **sometext with double star symbol( == asterisk )** then it makes _bold-text_ ,  _underscore-or-star-symbol-one-italic_
     And if you wrap that letters with one star symbol or underscore between them
     without any space first and last letter, it turns *italic-letter*, _italic-Letter_ 
+    And if you add ~~2-TilDa-Sign~~  ,  then you'll see a strike-through symbol in the center of you letters.  
 
 And to express right-angled symbol in the preview panel, like \<h1\> Tag,
 
