@@ -24,7 +24,7 @@ int main(void)
 ``
 
 // yy is yank(==jerk) which means drag and copy one line to the other,
-        // yw is yank word which meanse cpoy one word to the next.
+        // yw is yank word which meanse copy one word to the next.
         // p means paste(== v) like ctrl+c , and ctrl+v in the Window System.
         // 
         // In the Command Mode, if you type yy, then current line coppied in the Buffer,
